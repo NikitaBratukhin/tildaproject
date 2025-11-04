@@ -1,0 +1,52 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Контакты — DELTA GROUP JAPAN{% endblock %}
+
+{% block content %}
+<section class="text-section container">
+  <h1>Контакты</h1>
+  <div class="text-content">
+    <p>Свяжитесь с нами любым удобным способом. Мы всегда на связи и готовы ответить на ваши вопросы.</p>
+
+    <h2>Наши адреса в Южно-Сахалинске</h2>
+    <p><strong>Офис:</strong> г. Южно‑Сахалинск, ул. Мира, д. 64, этаж 3, офис 301</p>
+    <p><strong>Сервис:</strong> г. Южно‑Сахалинск, ул. Мира, д. 64</p>
+    <p><strong>Кузовной ремонт:</strong> г. Южно‑Сахалинск, ул. Мира, д. 64</p>
+    <p><strong>Авторазбор:</strong> г. Южно‑Сахалинск, ул. Мира, д. 64</p>
+
+    <h2>Телефоны</h2>
+    <ul>
+      <li><a href="tel:+79244986998">+7 (924) 498‑69‑98</a> (Дарья, основной)</li>
+      <li><a href="tel:+79242858061">+7 (924) 285‑80‑61</a> (Кузовной ремонт)</li>
+      <li><a href="tel:+79621001101">+7 (962) 100-11-01</a> (Авторазбор)</li>
+      <li><a href="tel:+819081008359">+81 90-8100-8359</a> (Япония)</li>
+    </ul>
+
+    <h2>Написать нам</h2>
+    <p>Самый быстрый способ связи — написать в мессенджер.</p>
+    <div class="hero__cta" style="margin-top: 1rem; margin-bottom: 2rem;">
+      <a href="https://t.me/deltagroupjapan" class="btn">Telegram</a>
+      <a href="https://wa.me/819081008359" class="btn btn--ghost" style="background: #fff;">WhatsApp</a>
+    </div>
+
+    <div id="calc-contacts" class="apply-card" style="margin-top: 3rem;" data-animate>
+      <h3>Форма обратной связи</h3>
+      <p style="text-align: center; margin-top: -1rem; margin-bottom: 1.5rem; font-size: 0.9rem;">Мы получим ваше сообщение в Telegram</p>
+      <form method="post" action="{% url 'contacts' %}">
+        {% csrf_token %}
+        <div class="field">
+          {{ form.name }}
+        </div>
+        <div class="field">
+          {{ form.phone }}
+        </div>
+        <div class="field">
+          {{ form.message }}
+        </div>
+        <button type="submit" class="btn">Отправить</button>
+      </form>
+    </div>
+  </div>
+</section>
+{% endblock %}

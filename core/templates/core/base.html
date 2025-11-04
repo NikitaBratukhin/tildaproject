@@ -1,0 +1,117 @@
+{% load static %}
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}DELTA GROUP JAPAN — Доставка из Японии и Кореи{% endblock %}</title>
+  <meta name="description" content="DELTA GROUP JAPAN — 30+ лет на рынке и 10 000+ успешных доставок. Авто, мото, спецтехника, запчасти и товары из Японии и Кореи." />
+  <meta name="theme-color" content="#E7717D" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="{% url 'home' %}" class="brand">
+          <span class="brand__logo">D</span>
+          <span>DELTA GROUP</span>
+        </a>
+
+        <div class="nav__links">
+          <a href="{% url 'home' %}">Главная</a>
+          <a href="{% url 'services' %}">Услуги</a>
+          <a href="{% url 'contacts' %}">Контакты</a>
+          <a href="https://t.me/deltagroupjapan" target="_blank">Telegram</a>
+        </div>
+
+        <div class="nav__cta">
+          <a href="https://wa.me/819081008359" target="_blank" class="btn--ghost">WhatsApp</a>
+          <a href="tel:+819081008359" class="btn">+81 90-8100-8359</a>
+        </div>
+
+        <button class="nav-toggle" aria-label="Открыть меню">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    {% block content %}
+    {% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="{% url 'home' %}" class="brand">
+            <span class="brand__logo">D</span>
+            <span>DELTA GROUP JAPAN</span>
+          </a>
+          <p>Доставка авто, мото, спецтехники и товаров из Японии и Кореи. Подбор, проверка, торги, логистика и таможня.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="{% url 'home' %}">Главная</a></li>
+            <li><a href="{% url 'services' %}">Услуги</a></li>
+            <li><a href="{% url 'contacts' %}">Контакты</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Документы</h4>
+          <ul>
+            <li><a href="{% url 'policy' %}">Политика</a></li>
+            <li><a href="{% url 'agreement' %}">Договор</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Контакты</h4>
+          <ul>
+            <li><a href="https://t.me/deltagroupjapan" target="_blank">Telegram</a></li>
+            <li><a href="https://wa.me/819081008359" target="_blank">WhatsApp</a></li>
+            <li><a href="tel:+79244986998">+7 924 498-69-98</a></li>
+            <li><a href="tel:+819081008359">+81 90-8100-8359</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 DELTA GROUP JAPAN</span>
+        <span>г. Южно-Сахалинск, ул. Мира, д. 64</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="fab">
+    <button class="fab__toggle" aria-label="Открыть контакты">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3.75h9m-9 3.75h9M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+      </svg>
+    </button>
+    <div class="fab__menu">
+      <a href="https://wa.me/819081008359" target="_blank" class="fab__item wa" aria-label="WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M19.001 4.903A9.817 9.817 0 0012.004 2C6.48 2 2.003 6.477 2.003 11.996c0 1.734.44 3.37 1.253 4.803L2.003 22l5.33-1.22a9.92 9.92 0 004.67 1.218h.001c5.522 0 9.998-4.476 9.998-9.997a9.922 9.922 0 00-2.997-7.098zm-7.001 15.08A8.13 8.13 0 017.37 18.39l-.273-.164-2.835.649.66-2.775-.18-.285a8.135 8.135 0 01-1.248-4.218c0-4.52 3.665-8.188 8.18-8.188a8.13 8.13 0 018.18 8.188c0 4.516-3.666 8.184-8.18 8.184zm4.49-5.188c-.248-.124-1.468-.726-1.695-.807-.228-.08-.393-.124-.558.124-.165.248-.642.807-.788.972-.146.165-.292.186-.54.062-.248-.124-1.047-.385-1.995-1.23-.738-.658-1.232-1.472-1.378-1.72-.146-.248-.016-.38.11-.504.11-.11.248-.288.372-.43.124-.145.165-.247.248-.412.082-.165.042-.308-.02-.432-.063-.124-.558-1.344-.765-1.84-.207-.496-.415-.429-.558-.437-.146-.01-.31.01-.476.01-.165 0-.434.062-.66.308-.227.248-.87.85-1.11 1.542-.24 1.11.363 2.164.415 2.33.053.165.807 1.3.1.97 2.16.29.38.31.5.09.247-.123.764-.515.87-.99.11-.474.11-.87-.06-1.036-.17-.164-.31-.247-.43-.31-.12-.06-.27-.03-.39.03h-.01c-.11.06-.24.15-.36.27-.12.12-.18.28-.12.42.06.14.36.56.78 1.08.6.72 1.12 1.22 1.26 1.36.27.28.5.38.7.42.33.06.63.03.88-.06.27-.1.83-.41 1.12-1.1.21-.49.21-.92.15-1.02-.06-.1-.12-.15-.24-.21-.12-.06-.27-.03-.39.03l-.01.01c-.11.06-.24.15-.36.27-.12.12-.18.28-.12.42.06.14.36.56.78 1.08.6.72 1.12 1.22 1.26 1.36.27.28.5.38.7.42.33.06.63.03.88-.06.27-.1.83-.41 1.12-1.1.21-.49.21-.92.15-1.02-.06-.1-.12-.15-.24-.21z"/></svg>
+      </a>
+      <a href="https://t.me/deltagroupjapan" target="_blank" class="fab__item tg" aria-label="Telegram">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.94 0C5.34 0 0 5.34 0 11.94s5.34 11.94 11.94 11.94 11.94-5.34 11.94-11.94S18.54 0 11.94 0zm5.06 8.11c-.15 1.56-1.02 5.12-1.44 7.14-.15.81-.46 1.03-.81.99-.6-.07-1.14-.38-1.78-.78-1.05-.65-1.65-1.02-2.82-1.78-.4-.25-.7-.49-.98-.82-.3-.34-.07-.55.22-.81.92-.85 2.16-1.99 2.37-2.16.2-.17.36-.4.15-.65-.2-.25-.5-.18-.7-.1-.38.16-2.58 1.7-3.32 2.26-.5.37-.8.5-1.12.48-.34-.03-.96-.18-1.44-.33-.56-.18-.96-.28-1-.18-.1.1.18.58.58 1.18.5 1.71 1.18 2.2 1.94 2.7 1.1.7 1.6.81 2.1.81.8 0 1.96-.45 2.7-1.4 1.02-1.3 1.88-4.2 2.1-5.63.02-.18.04-.42.04-.51 0-.3-.14-.42-.42-.3z"/></svg>
+      </a>
+      <a href="tel:+79244986998" class="fab__item tel" aria-label="Позвонить">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <script src="{% static 'js/main.js' %}"></script>
+</body>
+</html>

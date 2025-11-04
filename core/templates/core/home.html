@@ -1,0 +1,333 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}DELTA GROUP JAPAN — Доставка авто, мото, спецтехники и товаров из Японии и Кореи{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <div class="hero__grid">
+      <div class="hero__content">
+        <h1>Доставляем авто, мото, спецтехнику и товары из Японии и Кореи</h1>
+        <p>Подбор, проверка, торги, логистика и таможня — всё прозрачно и под ключ.</p>
+        <div class="hero__badges">
+          <span class="hero__badge">Авто из Японии под ключ</span>
+          <span class="hero__badge">Импорт из Японии и Кореи</span>
+          <span class="hero__badge">Отчёты по каждому этапу</span>
+        </div>
+        <div class="hero__cta">
+          <a href="https://t.me/deltagroupjapan" class="btn">Активные лоты в Telegram</a>
+          <a href="#calc" class="btn btn--ghost">Рассчитать доставку</a>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="tilt">
+          <div class="car-card">
+            <img src="https://placehold.co/600x400/0b1220/E7717D?text=Toyota+RAV4" alt="Пример авто" />
+            <div class="shine"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats-section">
+  <div class="container">
+    <div class="stats" data-animate>
+      <div class="stat">
+        <div class="stat__num" data-from="0" data-to="10000" data-suffix="+">0</div>
+        <div class="stat__label">Доставок</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num" data-from="0" data-to="30" data-suffix="+">0</div>
+        <div class="stat__label">Лет на рынке</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num" data-from="0" data-to="500" data-suffix="+">0</div>
+        <div class="stat__label">Партнеров в Японии</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num" data-from="0" data-to="24" data-suffix="/7">0</div>
+        <div class="stat__label">На связи</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="steps-section" style="background: #f8fafc; padding-top: 5rem; padding-bottom: 5rem;">
+  <div class="container">
+    <div style="text-align: center; margin-bottom: 3rem;">
+      <h2>Как мы работаем</h2>
+      <p>5 простых шагов к вашему новому автомобилю</p>
+    </div>
+    <div class="steps2" data-animate>
+      <div class="step2">
+        <div class="step2__icon">1</div>
+        <div>
+          <h3>Заявка</h3>
+          <p>Фиксируем бюджет и требования</p>
+        </div>
+      </div>
+      <div class="step2">
+        <div class="step2__icon">2</div>
+        <div>
+          <h3>Подбор</h3>
+          <p>Проверяем лоты и аукционник</p>
+        </div>
+      </div>
+      <div class="step2">
+        <div class="step2__icon">3</div>
+        <div>
+          <h3>Торги</h3>
+          <p>Выкупаем по оптимальной цене</p>
+        </div>
+      </div>
+      <div class="step2">
+        <div class="step2__icon">4</div>
+        <div>
+          <h3>Доставка</h3>
+          <p>Фото/видео отчёты по пути</p>
+        </div>
+      </div>
+      <div class="step2">
+        <div class="step2__icon">5</div>
+        <div>
+          <h3>Выдача</h3>
+          <p>Документы и передача ключей</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="categories-section">
+  <div class="container">
+    <div style="text-align: center; margin-bottom: 3rem;">
+      <h2>Категории товаров</h2>
+      <p>Работаем с Японией и Кореей</p>
+    </div>
+    <div class="grid" data-animate>
+      <div class="card cat">
+        <span class="cat__icon">Автомобили</span>
+        <h3>Авто под ключ</h3>
+        <p>Легковые, грузовые, рамные. Полная пошлина и конструкторы.</p>
+      </div>
+      <div class="card cat">
+        <span class="cat__icon">Спецтехника</span>
+        <h3>Спецтехника</h3>
+        <p>Погрузчики, экскаваторы, краны. Инспекция и запчасти.</p>
+      </div>
+      <div class="card cat">
+        <span class="cat__icon">Мото</span>
+        <h3>Мотоциклы</h3>
+        <p>Спортивные, дорожные, эндуро. С аукционов и стоянок.</p>
+      </div>
+      <div class="card cat">
+        <span class="cat__icon">Запчасти</span>
+        <h3>Запчасти</h3>
+        <p>Оригинал и контракт. Быстрая консолидация и отправка.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why-jp-kr-cars-neo">
+  <div class="container">
+    <div class="neo-content">
+      <h2 data-animate>Почему авто из Японии и Кореи?</h2>
+      <p data-animate>
+        Это не просто автомобили. Это стандарт качества, передовые технологии и непревзойденная надежность.
+        Мы помогаем получить доступ к лучшим предложениям на внутренних рынках этих стран, гарантируя прозрачность на каждом этапе.
+      </p>
+      <div id="calc" class="apply-card" data-animate>
+        <svg class="apply-card-svg-bg" xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600"><path fill="currentColor" d="M110.16 233.32C64.32 173.08 116.08 80.08 181.68 53.64c65.6-26.44 140.48-18.16 195.84 27.68s63.92 120.96 37.48 186.56c-26.44 65.6-80.08 140.48-145.68 166.92s-140.48 18.16-195.84-27.68c-55.36-45.84-27.68-120.96 37.48-186.56z" opacity="0.1" transform="rotate(30 300 300) scale(1.5)"></path></svg>
+        <h3>Рассчитать стоимость</h3>
+        <p style="text-align: center; margin-top: -1rem; margin-bottom: 1.5rem; font-size: 0.9rem;">Оставьте заявку, и мы свяжемся с вами</p>
+        <form method="post" action="{% url 'home' %}">
+          {% csrf_token %}
+          <div class="field">
+            {{ form.name }}
+          </div>
+          <div class="field">
+            {{ form.phone }}
+          </div>
+          <div class="field">
+            {{ form.message }}
+          </div>
+          <button type="submit" class="btn">Отправить заявку</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tg-hero">
+  <div class="tg-hero-bg"></div>
+  <div class="container">
+    <h2 data-animate>Свежие лоты и новости в нашем Telegram-канале</h2>
+    <p data-animate>Присоединяйтесь, чтобы первым узнавать о лучших предложениях, смотреть видео-обзоры и следить за процессом доставки.</p>
+    <a href="https://t.me/deltagroupjapan" target="_blank" class="btn" data-animate>Перейти в Telegram</a>
+    <div class="tg-phone tilt">
+      <img src="https://placehold.co/300x600/000000/FFFFFF?text=Telegram+Feed" alt="Телефон с лентой телеграм" style="border-radius: 20px; border: 10px solid #333;" />
+    </div>
+  </div>
+</section>
+
+<section class="reviews-section">
+  <div class="container">
+    <div style="text-align: center; margin-bottom: 3rem;">
+      <h2>Что о нас говорят</h2>
+      <p>Отзывы наших клиентов</p>
+    </div>
+  </div>
+  <div class="reviews-rail-wrapper">
+    <div class="reviews-rail">
+      <div class="review-card">
+        <div class="review-card__header">
+          <div class="review-card__avatar">В</div>
+          <div class="review-card__user">
+            <h4>Вера</h4>
+            <span>2024-05-29</span>
+          </div>
+        </div>
+        <div class="review-card__body">
+          <p>Ребята всё делают быстро и грамотно. Тачка — пушка бомба петарда 🔥🔥🔥 Дарья 💕</p>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-card__header">
+          <div class="review-card__avatar">ИР</div>
+          <div class="review-card__user">
+            <h4>Иван Рыльский</h4>
+            <span>2024-08-19</span>
+          </div>
+        </div>
+        <div class="review-card__body">
+          <p>Большое Спасибо команде и Константину лично за качественную работу! Обратился в компанию по рекомендации.</p>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-card__header">
+          <div class="review-card__avatar">А</div>
+          <div class="review-card__user">
+            <h4>Андрей</h4>
+            <span>2025-01-21</span>
+          </div>
+        </div>
+        <div class="review-card__body">
+          <p>Всë огонь, профи, тачка пришла огонь, по цене огонь, по срокам огонь!!!</p>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-card__header">
+          <div class="review-card__avatar">Д</div>
+          <div class="review-card__user">
+            <h4>Дмитрий</h4>
+            <span>2024-11-10</span>
+          </div>
+        </div>
+        <div class="review-card__body">
+          <p>Предпочтений в модели не было. Был бюджет и критерии. Константин подобрал лучшее предложение! Автомобиль на Сахалин был доставлен.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews-slider-section" style="background: #f8fafc; padding-top: 5rem; padding-bottom: 5rem;">
+  <div class="container" id="revCarousel">
+    <div class="reviews3-wrapper">
+      <div class="reviews3">
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">В</div>
+            <div class="review-card__user">
+              <h4>Вера</h4>
+              <span>2024-05-29</span>
+            </div>
+          </div>
+          <div class="review-card__body">
+            <p>Ребята всё делают быстро и грамотно. Тачка — пушка бомба петарда 🔥🔥🔥 Дарья 💕</p>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">ИР</div>
+            <div class="review-card__user">
+              <h4>Иван Рыльский</h4>
+              <span>2024-08-19</span>
+            </div>
+          </div>
+          <div class="review-card__body">
+            <p>Большое Спасибо команде и Константину лично за качественную работу! Обратился в компанию по рекомендации.</p>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">А</div>
+            <div class="review-card__user">
+              <h4>Андрей</h4>
+              <span>2025-01-21</span>
+            </div>
+          </div>
+          <div class="review-card__body">
+            <p>Всë огонь, профи, тачка пришла огонь, по цене огонь, по срокам огонь!!!</p>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">Д</div>
+            <div class="review-card__user">
+              <h4>Дмитрий</h4>
+              <span>2024-11-10</span>
+            </div>
+          </div>
+          <div class="review-card__body">
+            <p>Предпочтений в модели не было. Был бюджет и критерии. Константин подобрал лучшее предложение! Автомобиль на Сахалин был доставлен.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="rev-nav"></div>
+  </div>
+</section>
+
+<section id="faq" class="faq-section">
+  <div class="container" style="max-width: 800px;">
+    <div style="text-align: center; margin-bottom: 3rem;">
+      <h2>Частые вопросы</h2>
+    </div>
+    <div class="faq-list" data-animate>
+      <details class="faq-item">
+        <summary>Какие гарантии прозрачности?</summary>
+        <div class="faq-content">
+          <p>Мы предоставляем полный доступ к аукционной системе, аукционный лист, фото и видео на каждом этапе (покупка в Японии, порт, погрузка, таможня). Все расходы подтверждаются документально.</p>
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>Как проходит подбор и покупка авто?</summary>
+        <div class="faq-content">
+          <p>1. Заключаем договор, вносите предоплату.<br>2. Подбираем лоты по вашим критериям, согласовываем.<br>3. Участвуем в торгах.<br>4. После выигрыша - оплата инвойса (стоимость авто + расходы по Японии).<br>5. Доставка в порт РФ, таможня, оплата пошлины.<br>6. Получение авто.</p>
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>Можно без предоплаты?</summary>
+        <div class="faq-content">
+          <p>Нет, предоплата является гарантией ваших намерений и используется для бронирования лотов на аукционе. Размер предоплаты фиксируется в договоре.</p>
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>Сроки доставки из Японии/Кореи?</summary>
+        <div class="faq-content">
+          <p>Ориентировочные сроки:<br>
+          - Япония (Авто): 4-8 недель до Владивостока + доставка по РФ.<br>
+          - Корея (Авто): 3-6 недель до Владивостока + доставка по РФ.<br>
+          Сроки могут меняться в зависимости от загруженности портов, таможни и логистических цепочек.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

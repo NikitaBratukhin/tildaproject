@@ -1,0 +1,14 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Спасибо за заявку! — DELTA GROUP JAPAN{% endblock %}
+
+{% block content %}
+<section class="text-section container" style="padding-top: 8rem; padding-bottom: 8rem; text-align: center;">
+  <h1 data-animate>Спасибо!</h1>
+  <p data-animate style="transition-delay: 0.1s;">Ваша заявка принята. Мы свяжемся с вами в ближайшее время.</p>
+  <div data-animate style="transition-delay: 0.2s;">
+    <a href="{% url 'home' %}" class="btn">Вернуться на главную</a>
+  </div>
+</section>
+{% endblock %}
